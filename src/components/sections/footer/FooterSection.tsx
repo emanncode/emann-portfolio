@@ -64,6 +64,13 @@ export default function FooterSection() {
               <p className="mt-2 text-sm text-white/35">
                 Designing and building premium digital experiences.
               </p>
+              <a
+                href="https://emanncode.work"
+                className="mt-6 inline-flex items-center gap-2 rounded-lg border border-primary/30 bg-primary/10 px-4 py-2 text-sm font-medium text-primary transition-all hover:bg-primary hover:text-bg"
+              >
+                View New Portfolio
+                <ArrowUpRight size={16} />
+              </a>
             </div>
           </Reveal>
 

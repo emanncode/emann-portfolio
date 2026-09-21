@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Navbar from "@/components/layout/navbar/Navbar";
 
 import Hero from "@/components/sections/hero/Hero";
@@ -14,8 +15,19 @@ import PageTransition from "@/components/providers/PageTransition";
 import Divider from "@/components/ui/divider/Divider";
 
 import IntroLoader from "@/components/loaders/IntroLoader";
+import PortfolioRedirectModal from "@/components/modals/PortfolioRedirectModal";
 
 export default function App() {
+  const [showRedirectModal, setShowRedirectModal] = useState(true);
+
+  if (showRedirectModal) {
+    return (
+      <main className="min-h-screen bg-bg text-text">
+        <PortfolioRedirectModal onContinue={() => setShowRedirectModal(false)} />
+      </main>
+    );
+  }
+
   return (
     <main className="min-h-screen bg-bg text-text">
       <IntroLoader />
