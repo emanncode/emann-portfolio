@@ -2,32 +2,18 @@ import ExperienceCard from "./ExperienceCard";
 
 const experiences = [
   {
-    year: "04/2025 — 12/2025",
-    role: "Frontend Developer",
+    year: "16 Apr 2025 — 19 Dec 2025",
+    role: "Frontend Developer Intern",
     company: "Thegigs.co",
     description:
-      "Built scalable frontend systems and premium user experiences using React, Next.js, TypeScript, and modern component architecture in a fast-paced startup environment.",
+      "Remote frontend internship focused on building and refining web interfaces.",
   },
   {
-    year: "11/2025 — Present",
-    role: "Frontend & Backend Engineer",
+    year: "Dec 2025 — Present",
+    role: "Frontend Developer Intern",
     company: "Rouvoo",
     description:
-      "Owned full-stack product development — from APIs and database architecture to UI systems and production-ready application engineering across the stack.",
-  },
-  {
-    year: "04/2025 — Present",
-    role: "Frontend Engineer",
-    company: "Browpay (Fintech)",
-    description:
-      "Developed responsive, accessible fintech interfaces. Collaborated closely with backend systems and product teams to ship financial tools that users trust.",
-  },
-  {
-    year: "2022 — Present",
-    role: "Freelance Developer",
-    company: "Self Employed",
-    description:
-      "Building web apps, admin dashboards, landing pages, mobile applications, and scalable frontend systems for clients and personal products across industries.",
+      "Remote frontend work using React, Tailwind CSS, and Figma-based implementation.",
   },
 ];
 
@@ -37,7 +23,7 @@ export default function ExperienceTimeline() {
       <div className="flex flex-col">
         {experiences.map((experience, index) => (
           <ExperienceCard
-            key={experience.role}
+            key={experience.company}
             {...experience}
             delay={index * 0.08}
           />
