@@ -5,7 +5,7 @@ import SectionLabel from "@/components/ui/section-label/SectionLabel";
 
 const skillGroups = [
   {
-    title: "Web Frontend",
+    title: "Web Development",
     skills: [
       { label: "React", highlighted: true },
       { label: "Next.js", highlighted: true },
@@ -17,55 +17,42 @@ const skillGroups = [
     ],
   },
   {
-    title: "Backend & Database",
+    title: "Backend & Data",
     skills: [
+      { label: "Go", highlighted: true },
       { label: "PHP", highlighted: true },
-      { label: "Node.js", highlighted: true },
       { label: "SQL", highlighted: true },
-      { label: "MySQL", highlighted: true },
-      { label: "REST APIs" },
+      { label: "MySQL" },
+      { label: "SQLite" },
       { label: "Supabase" },
-      { label: "Database Design" },
+      { label: "REST APIs" },
     ],
   },
   {
-    title: "Mobile",
+    title: "Mobile Development",
     skills: [
       { label: "React Native", highlighted: true },
       { label: "Expo", highlighted: true },
-      { label: "Flutter", highlighted: true },
-      { label: "Cross Platform" },
-      { label: "Android / iOS" },
+      { label: "Cross-platform apps" },
     ],
   },
   {
-    title: "Animation & 3D",
+    title: "Engineering Practice",
     skills: [
-      { label: "Framer Motion", highlighted: true },
-      { label: "GSAP", highlighted: true },
-      { label: "Three.js" },
-      { label: "Micro Interactions" },
-      { label: "Scroll Animations" },
+      { label: "Component design" },
+      { label: "API integration" },
+      { label: "Database design" },
+      { label: "Role-based access" },
+      { label: "Offline workflows" },
     ],
   },
   {
-    title: "Architecture",
-    skills: [
-      { label: "Component Design" },
-      { label: "Performance" },
-      { label: "State Management" },
-      { label: "Reusable Systems" },
-      { label: "Real-time Features" },
-    ],
-  },
-  {
-    title: "Workflow",
+    title: "Tools",
     skills: [
       { label: "Git / GitHub" },
       { label: "Vercel" },
       { label: "Figma" },
-      { label: "Problem Solving" },
-      { label: "Always Shipping" },
+      { label: "VS Code" },
     ],
   },
 ];
