@@ -7,9 +7,9 @@ const links = [
     href: "https://github.com/emanncode",
   },
   {
-    label: "X / Twitter",
-    value: "@emanncodedev",
-    href: "https://x.com/emanncodedev",
+    label: "X",
+    value: "@emanncode",
+    href: "https://x.com/emanncode",
   },
   {
     label: "WhatsApp",
@@ -19,12 +19,12 @@ const links = [
   {
     label: "LinkedIn",
     value: "linkedin.com/in/emmanuel-olajubaje",
-    href: "https://linkedin.com/in/emmanuel-olajubaje",
+    href: "https://www.linkedin.com/in/emmanuel-olajubaje-86178a42a/",
   },
   {
-    label: "Links",
-    value: "linktr.ee/emanncode",
-    href: "https://linktr.ee/emanncode",
+    label: "Portfolio",
+    value: "emanncode.work",
+    href: "https://emanncode.work",
   },
 ];
 
